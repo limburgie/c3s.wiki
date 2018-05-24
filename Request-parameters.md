@@ -1,0 +1,1 @@
+This page explains how to use request parameters to make your pages more dynamic.
