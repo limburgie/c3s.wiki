@@ -79,4 +79,87 @@ A page defined inside `c3s.json` can use a template using the (surprise!) `templ
 }
 ```
 
-Notice how, instead of referencing a `content` file, the Home page now uses the `template` field to reference the `base` template.
+Notice how, instead of referencing a `content` file, the Home page now uses the `template` field to reference the `base` template. Also, the page needs to define what content to replace the `${inserts.body}` placeholder with. In this case, the placeholder is replaced with the contents in the `home.ftl` file.
+
+So in this case, `home.ftl` only represents the non-static part of the page. So it should not contain any `<html>` or `<body>` tags, but just the actual contents of the page, e.g.:
+
+```html
+<p>Welcome to our new homepage!!</p>
+```
+
+Together with the template, defined above, C3S will automatically merge this with the following page as a result:
+
+```ftl
+<!doctype html>
+<html>
+    <head>
+        <title>${site.name}</title>
+    </head>
+    <body>
+        <ul>
+            <#list site.pages as page>
+                <li><a href="/${page.friendlyUrl}">${page.name}</a></li>
+            </#list>
+        </ul>
+        <h1>${request.page.name}</h1>
+        <p>Welcome to our new homepage!!</p>
+    </body>
+</html>
+```
+
+The same process can of course be repeated for other pages.
+
+## Nested page templates
+
+Page templates are extremely flexible, because they can inherit from each other as well. Suppose you want to provide 2 different templates for the UB33 band: one for album descriptions and one for tour descriptions. Both of these templates would however extend from the same base template, which contains the basic header and navigation components and static assets like stylesheets and Javascript.
+
+In that case, you can let the album and tour templates extend from the base template in `c3s.json`:
+
+```json
+{
+    "name": "UB33 Music",
+
+    "templates": [
+        {
+            "name": "base",
+            "contents": "templates/base.ftl"
+        },
+        {
+            "name": "album",
+            "extendsFrom": "base",
+            "inserts": {
+                "main": "templates/album.ftl"
+            }
+        },
+        {
+            "name": "tour",
+            "extendsFrom": "base",
+            "inserts": {
+                "main": "templates/tour.ftl"
+            }
+    ],
+
+    "pages": [
+        {
+            "friendlyUrl": "crazy-horses",
+            "name": "Crazy Horses",
+            "template": "album",
+            "inserts": {
+                "body": "pages/albums/crazy-horses.ftl"
+            }
+        },
+        {
+            "friendlyUrl": "farrier-tour",
+            "name": "Farrier Tour",
+            "template": "tour",
+            "inserts": {
+                "body": "pages/tours/farrier-tour.ftl"
+            }
+        }
+    ]
+}
+```
+
+Notice how the `extendsFrom` field is used to let the `album` and `tour` templates inherit from the `base` template. These templates replace the `${inserts.main}` placeholder with a template file that on its turn exposes an `${inserts.body}` placeholder that is finally replaced in the actual pages using these templates.
+
+Usually, it is a bad smell if you need deeply nested templates for your site. Using [Request parameters](Request-parameters) you can make normal pages more dynamic, because their contents can be rendered based on the values of those parameters. Most oftenly, this is a nice alternative to nesting templates.
