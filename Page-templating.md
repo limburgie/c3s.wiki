@@ -137,6 +137,7 @@ In that case, you can let the album and tour templates extend from the base temp
             "inserts": {
                 "main": "templates/tour.ftl"
             }
+        }
     ],
 
     "pages": [
