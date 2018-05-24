@@ -1,12 +1,13 @@
-* What is C3S?
+* [What is C3S?](Home)
 * Getting started
   * Install and set up C3S
   * Hello world example
 * Manage page structure
-  * Define pages
-  * Page templating
+  * [Define pages](Define-pages)
+  * [Page templating](Page-templating)
 * Write page contents
-  * Page variables
-  * Content API
-  * Request parameters
+  * [Page variables](Page-variables)
+  * [Content API](Content-API)
+  * [Templating engines](Templating-engines)
+  * [Request parameters](Request-parameters)
 
