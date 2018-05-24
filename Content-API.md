@@ -1,0 +1,1 @@
+This pages describes the function calls that are available through the generic Content API.
