@@ -1,3 +1,4 @@
+* What is C3S?
 * Getting started
   * Install and set up C3S
   * Hello world example
