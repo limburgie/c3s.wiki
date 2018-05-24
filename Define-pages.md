@@ -62,6 +62,10 @@ The list of pages inside `c3s.json` can be a hierarchical, multi-level list. Mea
 
 Note that the parent page (About us) does not have to have a friendly URL if you don't want it to. Of course in that case, only the children of About us will be accessible through their respective URL.
 
+## Hidden pages
+
+TODO
+
 ## Index page
 
 The index page is the page your site visitor is redirected to if no relative URL is used. By default, the index page is the first page inside the list of pages. So in the above example, www.ub33-music.com will redirect to the Home page.
