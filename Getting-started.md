@@ -1,1 +1,0 @@
-To get you started with C3s, you need the following:
