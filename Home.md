@@ -116,4 +116,4 @@ And that's it! Your basic site with templating and content querying is finished!
 
 ## Wanna know more?
 
-Check out the topics on the left to learn more about C3S.
+Check out the topics in the right pane to learn more about C3S.
