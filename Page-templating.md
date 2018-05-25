@@ -53,7 +53,7 @@ Notice how, underneath the heading containing the page name, `{inserts.body}` is
 
 ## Use a page template
 
-A page defined inside `c3s.json` can use a template using the (surprise!) `template` field. Apart from defining which template is to be used, the page should also decide how the placeholders should be replaced. For example:
+A page defined inside `c3s.json` can link to a template using the (surprise!) `template` field. Apart from defining which template is to be used, the page should also decide how the template's placeholders should be replaced. For example:
 
 ```json
 {
