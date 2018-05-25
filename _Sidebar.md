@@ -6,8 +6,8 @@
   * [Define pages](Define-pages)
   * [Page templating](Page-templating)
 * Write page contents
-  * [Page variables](Page-variables)
+  * [Content repositories](Content-repositories)
   * [Content API](Content-API)
+  * [Page variables](Page-variables)
   * [Templating engines](Templating-engines)
   * [Request parameters](Request-parameters)
-
