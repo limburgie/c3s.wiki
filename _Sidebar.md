@@ -8,6 +8,8 @@
 * Write page contents
   * [Content repositories](Content-repositories)
   * [Content API](Content-API)
+    * [Query builder](Query-builder)
+    * [Content model](Content-model)
   * [Page variables](Page-variables)
   * [Templating engines](Templating-engines)
   * [Request parameters](Request-parameters)
