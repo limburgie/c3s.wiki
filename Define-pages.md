@@ -66,7 +66,7 @@ Note that the parent page (About us) does not have to have a friendly URL if you
 
 In [page templates](Page-templating) it is common to list available pages to construct a site navigation. This can be achieved through the `${site.pages}` built-in [page variable](Page-variables). It is possible to hide pages in this navigation by specifying the `hidden` field.
 
-E.g. suppose you have a homepage but you don't want to list it in the navigation, because your visitors can already reach the homepage by clicking the site logo in the banner.
+E.g. suppose you have a homepage but you don't want to list it in the navigation, because your visitors can already reach the homepage by clicking the site logo in the banner. Use the `hidden` field for this purpose:
 
 ```json
 {
@@ -76,6 +76,8 @@ E.g. suppose you have a homepage but you don't want to list it in the navigation
     "contents": "pages/home.ftl"
 }
 ```
+
+The default value for `hidden` is `false`, so in that case you can just omit the field.
 
 ## Index page
 
