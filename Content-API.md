@@ -2,7 +2,19 @@ As soon as we've connected C3S to a valid [content repository](Content-repositor
 
 ## Getting started with the content API 
 
-C3S' content API was implemented using the [builder pattern](https://en.wikipedia.org/wiki/Builder_pattern). 
+C3S' content API exists of a content model and a query builder. Basically, you first query the repository for one or more of its content items using the query builder. After that, you get the necessary field(s) of the returned content items using the content model.
+
+In its most basic form, it looks something like this:
+
+```ftl
+<ul>
+<#list api.query("reference").findAll() as reference>
+    <li>${reference.getText("name")}</li>
+</#list>
+</ul>
+```
+
+For a full reference, check out the dedicated Wiki pages of the [query builder](Query-builder) and the [content model](Content-model).
 
 ## Accessing the native API
 
