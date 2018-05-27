@@ -1,11 +1,10 @@
 In order to getting started with C3S, we have to go through a few steps:
 
-1. Download the C3S Quickstart bundle
-2. Configure a virtual host for your website
-4. Start C3S
-5. Define site pages
-6. Create an account and a sample repository at Prismic.io
-7. Query content from the repository in your site pages
+1. Download the C3S Quickstart bundle.
+2. Configure a virtual host for your website.
+4. Start C3S.
+6. Create a Prismic.io account, repository and content.
+7. Query content from the repository in your site pages.
 
 ## Download the C3S Quickstart bundle
 
@@ -38,7 +37,7 @@ $ java -jar c3s.jar
 
 You should now be able to access http://www.c3s-quickstart.com:8080 in your browser!
 
-## Create an account and a sample repository with some content at Prismic.io
+## Create a Prismic.io account, repository and content
 
 ### Create a Prismic.io account and repository
 
