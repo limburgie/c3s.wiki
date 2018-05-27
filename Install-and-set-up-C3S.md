@@ -1,14 +1,16 @@
 In order to getting started with C3S, we have to go through a few steps:
 
-1. Download the C3S Quickstart bundle.
+1. Download C3S and the C3S Quickstart site.
 2. Configure a virtual host for your website.
 4. Start C3S.
 6. Create a Prismic.io account, repository and content.
 7. Query content from the repository in your site pages.
 
-## Download the C3S Quickstart bundle
+## Download C3S and the C3S Quickstart site
 
-Download the latest `c3s-quickstart.zip` from https://github.com/limburgie/c3s/releases. Move it into a dedicated folder and unpack it.
+* Create a dedicated folder, e.g. `/Users/peter/playground/c3s`.
+* Download the latest C3S release from https://github.com/limburgie/c3s/releases and move it into the folder you've just created.
+* Download the latest C3S Quickstart site from https://github.com/limburgie/c3s-quickstart-site/archive/master.zip and unpack it inside the folder you've just created.
 
 ## Configure a virtual host for your website
 
@@ -18,22 +20,26 @@ Add the following to your `/etc/hosts` file:
 127.0.0.1      www.c3s-quickstart.com
 ```
 
-Also, inside the unpacked folder, update the last line of the `application.properties` file so that it reflects the location of the `site` folder (included in the bundle) for your local system, e.g.:
+Now create an `application.properties` file next to the location of your `c3s.jar` file with the following contents:
 
 ```properties
-c3s.local.registry.www.c3s-quickstart.com.id=file:///Users/peter/sandbox/c3s-quickstart/site
+c3s.local.registry.www.c3s-quickstart.com.name=C3S Quickstart Site
+c3s.local.registry.www.c3s-quickstart.com.type=WEB_SERVER
+c3s.local.registry.www.c3s-quickstart.com.id=file:///Users/peter/playground/c3s/c3s-quickstart-site
 ```
+
+Make sure the `c3s.local.registry.www.c3s-quickstart.com.id` value points to the folder that contains the `c3s.json` configuration file!
 
 ## Start C3S
 
 Start the application. Make sure you're using a JDK 1.8 or later.
 
 ```
-$ cd /Users/peter/sandbox/c3s-quickstart
+$ cd /Users/peter/playground/c3s
 $ java -jar c3s.jar
 ```
 
-You should now be able to access http://www.c3s-quickstart.com:8080 in your browser!
+You should now be able to access http://www.c3s-quickstart.com:8080 in your browser! Also, you should be able to navigate between the Home and News pages.
 
 ## Create a Prismic.io account, repository and content
 
@@ -74,7 +80,7 @@ First, we need to configure our repository inside the `c3s.json` configuration f
 
 ### Query for content
 
-Inside the `pages/news.ftl` page, Add the following piece of code:
+If you've used different values for the content type (`news`) and field name (`title`), make sure to update `pages/news.ftl` with the appropriate values:
 
 ```ftl
 <ul>
