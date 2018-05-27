@@ -9,7 +9,7 @@ In order to getting started with C3S, we have to go through a few steps:
 ## Download C3S and the C3S Quickstart site
 
 * Create a dedicated folder, e.g. `/Users/peter/playground/c3s`.
-* Download the latest C3S release from https://github.com/limburgie/c3s/releases and move it into the folder you've just created.
+* Download the `c3s.jar` binary from the latest C3S release from https://github.com/limburgie/c3s/releases and move it into the folder you've just created.
 * Download the latest C3S Quickstart site from https://github.com/limburgie/c3s-quickstart-site/archive/master.zip and unpack it inside the folder you've just created.
 
 ## Configure a virtual host for your website
