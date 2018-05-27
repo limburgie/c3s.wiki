@@ -4,6 +4,7 @@
 * Manage page structure
   * [Define pages](Define-pages)
   * [Page templating](Page-templating)
+  * [Include static content](Include-static-content)
 * Write page contents
   * [Content repositories](Content-repositories)
   * [Content API](Content-API)
