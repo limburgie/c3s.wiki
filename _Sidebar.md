@@ -1,7 +1,6 @@
 * [What is C3S?](Home)
 * Getting started
-  * Install and set up C3S
-  * Hello world example
+  * [Install and set up C3S](Install-and-set-up-C3S)
 * Manage page structure
   * [Define pages](Define-pages)
   * [Page templating](Page-templating)
