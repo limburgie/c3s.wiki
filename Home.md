@@ -6,7 +6,7 @@ C3S is a website builder that simplifies the creation and maintenance of content
 * Provide a way to decouple the structure of a website and its contents where:
   * the site structure is defined by page templates and configuration files, without implementing any Java or Javascript.
   * content is managed outside the platform through well established headless content providers.
-* Make a generic content query language that abstracts and simplifies access to content inside the (verbose) underlying content provider.
+* Make a generic content query language that abstracts and simplifies access to content inside the connected content repository.
 
 ## Who should use C3S?
 
