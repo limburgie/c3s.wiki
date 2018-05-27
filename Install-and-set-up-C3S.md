@@ -77,7 +77,6 @@ First, we need to configure our repository inside the `c3s.json` configuration f
 Inside the `pages/news.ftl` page, Add the following piece of code:
 
 ```ftl
-<#assign items = api.query("news").findAll(5)>
 <ul>
 <#list api.query("news").findAll() as item>
     <li>${item.getText("title")}</li>
