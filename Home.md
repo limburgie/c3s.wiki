@@ -22,7 +22,6 @@ In C3S, you first write a `c3s.json` file that defines the structure of your new
 ```json
 {
    "name": "INR Diary",
-   "templateEngine": "FREEMARKER",
 
    "contentRepositoryConnection": {
       "type": "PRISMIC",
@@ -112,8 +111,8 @@ In this case, `${inserts.body}` gets replaced with the contents of the `pages/ne
 
 What this means is that the content provider (in this case a Prismic.io repository) will be queried for the 5 most recent content items of type "news", ordered by date. It will then display title, banner and body text for those articles.
 
-And that's it! Your basic site with templating and content querying is finished!
+And that's it! A basic site with templating and content querying is finished!
 
 ## Wanna know more?
 
-Check out the topics in the right pane to learn more about C3S.
+Check out the topics in the sidebar on the right to learn more about C3S.
