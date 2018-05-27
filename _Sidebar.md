@@ -14,5 +14,7 @@
   * [Page variables](Page-variables)
   * [Templating engines](Templating-engines)
   * [Request parameters](Request-parameters)
+* Manage multiple sites
+  * [Site registry](Site-registry)
 * How does it work?
   * [Architecture](Architecture)
