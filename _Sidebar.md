@@ -14,3 +14,5 @@
   * [Page variables](Page-variables)
   * [Templating engines](Templating-engines)
   * [Request parameters](Request-parameters)
+* How does it work?
+  * [Architecture](Architecture)
