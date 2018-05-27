@@ -25,7 +25,7 @@ Now create an `application.properties` file next to the location of your `c3s.ja
 ```properties
 c3s.local.registry.www.c3s-quickstart.com.name=C3S Quickstart Site
 c3s.local.registry.www.c3s-quickstart.com.type=WEB_SERVER
-c3s.local.registry.www.c3s-quickstart.com.id=file:///Users/peter/playground/c3s/c3s-quickstart-site
+c3s.local.registry.www.c3s-quickstart.com.id=file:///Users/peter/playground/c3s/c3s-quickstart-site-master
 ```
 
 Make sure the `c3s.local.registry.www.c3s-quickstart.com.id` value points to the folder that contains the `c3s.json` configuration file!
@@ -69,7 +69,7 @@ You should now be able to access http://www.c3s-quickstart.com:8080 in your brow
 
 ### Configure the content repository
 
-First, we need to configure our repository inside the `c3s.json` configuration file. Replace the `c3s-quickstart` prefix in the `repositoryId` with the alphanumeric repository name you chose in the previous step. If you forgot, check what's in the URL of your Prismic.io dashboard.
+First, we need to configure our repository inside the `c3s.json` configuration file of the quickstart site. Replace the `c3s-quickstart` prefix in the `repositoryId` with the alphanumeric repository name you chose in the previous step. If you forgot, check what's in the URL of your Prismic.io dashboard.
 
 ```json
 "contentRepositoryConnection": {
@@ -80,7 +80,7 @@ First, we need to configure our repository inside the `c3s.json` configuration f
 
 ### Query for content
 
-If you've used different values for the content type (`news`) and field name (`title`), make sure to update `pages/news.ftl` with the appropriate values:
+If you've used different values for the content type (`news`) and field name (`title`), make sure to update `pages/news.ftl` of the quickstart site with the appropriate values:
 
 ```ftl
 <ul>
