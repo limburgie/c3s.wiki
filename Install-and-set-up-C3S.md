@@ -18,7 +18,7 @@ Add the following to your `/etc/hosts` file:
 127.0.0.1      www.c3s-quickstart.com
 ```
 
-Also, inside the unpacked folder, update the last line of the `application.properties` file so that it reflects the location of the `site` folder for your local system, e.g.:
+Also, inside the unpacked folder, update the last line of the `application.properties` file so that it reflects the location of the `site` folder (included in the bundle) for your local system, e.g.:
 
 ```properties
 c3s.local.registry.www.c3s-quickstart.com.id=file:///Users/peter/sandbox/c3s-quickstart/site
