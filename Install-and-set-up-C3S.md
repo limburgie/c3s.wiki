@@ -39,6 +39,8 @@ $ cd /Users/peter/playground/c3s
 $ java -jar c3s.jar
 ```
 
+C3S should only need a few seconds to start up.
+
 You should now be able to access http://www.c3s-quickstart.com:8080 in your browser! Also, you should be able to navigate between the Home and News pages.
 
 ## Create a Prismic.io account, repository and content
