@@ -1,6 +1,7 @@
 * [What is C3S?](Home)
 * Getting started
   * [Install and set up C3S](Install-and-set-up-C3S)
+  * [Architecture](Architecture)
 * Manage page structure
   * [Define pages](Define-pages)
   * [Page templating](Page-templating)
@@ -16,5 +17,3 @@
   * [Request parameters](Request-parameters)
 * Manage multiple sites
   * [Site registry](Site-registry)
-* How does it work?
-  * [Architecture](Architecture)
