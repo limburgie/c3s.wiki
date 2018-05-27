@@ -1,4 +1,4 @@
-In order to getting started with C3S, we have to go through a few steps:
+In order to get started with C3S, we have to go through a few steps:
 
 1. Download C3S and the C3S Quickstart site.
 2. Configure a virtual host for your website.
@@ -96,4 +96,4 @@ Go to http://www.c3s-quickstart.com:8080/news and you should see the field value
 
 ## What's next?
 
-We recommend that you follow allow with the documentation in the sidebar, so you can get a full grasp of the possibilities of C3S!
+We recommend that you check out the documentation in the sidebar on the right, so you can get a full grasp of the possibilities of C3S!
