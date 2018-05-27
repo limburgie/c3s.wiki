@@ -9,7 +9,7 @@ In order to getting started with C3S, we have to go through a few steps:
 
 ## Download the C3S Quickstart bundle
 
-Download the latest bundle from https://github.com/limburgie/c3s/releases. 
+Download the latest `c3s-quickstart.zip` bundle from https://github.com/limburgie/c3s/releases. 
 
 Move the `c3s.jar` file into a dedicated folder and unpack it.
 
