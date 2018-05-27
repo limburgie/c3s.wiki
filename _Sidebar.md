@@ -4,7 +4,7 @@
 * Manage page structure
   * [Define pages](Define-pages)
   * [Page templating](Page-templating)
-  * [Include static content](Include-static-content)
+  * [Reference static resources](Reference-static-resources)
   * [Error page](Error-page)
 * Write page contents
   * [Content repositories](Content-repositories)
