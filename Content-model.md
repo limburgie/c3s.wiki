@@ -68,7 +68,7 @@ Call `getGeolocation(fieldName)` to return a `GeoLocationField` object. Then ret
 <#assign lat = address.latitude>
 <#assign lon = address.longitude>
 <iframe width="100%" height="450" frameborder="0" style="border:0; margin-bottom: 10px" allowfullscreen
-    src="https://www.google.com/maps/embed/v1/place?key=XXX&q=${lat},${lon}&zoom=16"></iframe>
+    src="https://www.google.com/maps/embed/v1/place?key=XXX&amp;q=${lat},${lon}&amp;zoom=16"></iframe>
 ```
 
 ## Asset
