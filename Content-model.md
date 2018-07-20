@@ -20,6 +20,16 @@ ${body.html}                 <#-- returns e.g. "<p>This alinea counts 33 charact
 ${body.abbreviate(20)}       <#-- returns "This alinea counts..."
 ```
 
+## Boolean
+
+Call `getBoolean(fieldName)` to return a boolean to be directly used in conditionals.
+
+```ftl
+<#if contentItem.getBoolean("active")>
+    ${contentItem.getText("name")
+</#if>
+```
+
 ## Image
 
 Call `getImage(fieldName)` to return an `ImageField` object. From this object, you can retrieve the image's URL or its alternative text:
@@ -36,7 +46,8 @@ Call `getDate(fieldName)` to return a `DateField` object. Then use one of the `f
 ```ftl
 <#assign publishDate = contentItem.getDate("published_at")>
 Published on <em>${publishDate.format("dd/MM/yyyy")}</em>
-Gepubliceerd op <em>${publishDate.format("EEEE d MMMM yyyy 'om' HH'u'mm", "nl_BE")}</em>
+Published at <em>${publishDate.format("HH:mm").withTimeZone("Europe/Brussels")}</em>
+Gepubliceerd op <em>${publishDate.format("EEEE d MMMM yyyy 'om' HH'u'mm").withLocale("nl_BE")}</em>
 ```
 
 ## Number
@@ -45,9 +56,9 @@ Call `getNumber(fieldName)` to return a `NumberField` object. Then use one of th
 
 ```ftl
 <#assign percentage = contentItem.getNumber("pct")>
-Progress: ${percentage.format("0")}%                 <#-- returns e.g. "54" -->
-Progress: ${percentage.format("00.0#")}              <#-- returns e.g. "54.34" or "54.6" -->
-Voortgang: ${percentage.format("00.00", "nl_BE")}    <#-- returns e.g. "54,34" -->
+Progress: ${percentage.format("0")}%                            <#-- returns e.g. "54" -->
+Progress: ${percentage.format("00.0#")}                         <#-- returns e.g. "54.34" or "54.6" -->
+Voortgang: ${percentage.format("00.00").withLocale("nl_BE")}    <#-- returns e.g. "54,34" -->
 ```
 
 ## WebLink
@@ -80,6 +91,17 @@ Call `getAsset(fieldName)` to return an `AssetLink` object. Besides its URL, all
 <a href="${doc.url}">${doc.url}</a> (${link.extension}, ${link.size!?c}, ${link.type!}, ${link.filename!})
 ```
 
+## Group
+
+Call `getGroup(fieldName)` to return a repeatable field container inside your content item. From there on, you can proceed and retrieve properties of the elements of this field container.
+
+```ftl
+<#list contentItem.getGroup("testimonials") as testimonial>
+    <blockquote>${testimonial.getText("body")}</blockquote>
+    - ${testimonial.getText("name")}
+</#list>
+```
+
 ## Reference
 
 Call `getReference(fieldName)` to return the `ContentItem` object that was referenced. From there on, use any of the methods above to retrieve data from this content item.
@@ -88,4 +110,3 @@ Call `getReference(fieldName)` to return the `ContentItem` object that was refer
 <#assign author = contentItem.getReference("author")>
 ${author.getText("firstName")}
 ```
-
