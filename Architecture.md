@@ -6,5 +6,5 @@ C3S effectively decouples page structure from dynamically managed content. The a
 2. C3S queries the [site registry](Site-registry) for the location of the site and it reads the `c3s.json` from this site.
 3. C3S retrieves the [page information](Define-pages). If necessary, it assembles the page with its [template](Page-templating) and it handles any [request parameters](Request-parameters).
 4. It then executes all [content queries](Content-API) in the page contents.
-5. The content repository returns the results for those queries.
+5. The [content repository](Content-repositories) returns the results for those queries.
 6. The page is now ready to be served to the client.
