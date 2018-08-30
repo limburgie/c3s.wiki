@@ -58,7 +58,7 @@ In C3S, you first write a `c3s.json` file that defines the structure of your new
 
 If you look closely at the `c3s.json` file, you can see that both pages use the same template (`base`). This page template looks something like this:
 
-```ftl
+```html
 <!DOCTYPE html>
 <html>
     <head>
@@ -98,7 +98,7 @@ E.g. the definition of the news page inside `c3s.json` looks like this:
 
 In this case, `${inserts.body}` gets replaced with the contents of the `pages/news.ftl` file. This file looks something like this:
 
-```ftl
+```html
 <#assign items = api.query("news").orderByDesc("date").findAll(5)>
 <#list items as item>
     <article>
