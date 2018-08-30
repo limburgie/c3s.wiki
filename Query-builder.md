@@ -2,7 +2,7 @@ This page gives a full reference of the different options when building content 
 
 ## Get all items
 
-```freemarker
+```
 ${api.query("book").findAll()}
 ```
 
