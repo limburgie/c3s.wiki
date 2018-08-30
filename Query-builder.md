@@ -27,7 +27,7 @@ Returns the 2nd page of maximum 5 books.
 ## Get one item
 
 ```
-${api.query("book").findFirst()}
+${api.query("book").findOne()}
 ```
 
 Returns `null` if no results are found. Returns the first item in the list if more than one is found.
