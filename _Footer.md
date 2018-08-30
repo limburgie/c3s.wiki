@@ -1,1 +1,1 @@
-Custom footer
+Did you read enough? Give C3S a try [now](Install-and-set-up-C3S)!
