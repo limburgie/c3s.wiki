@@ -48,3 +48,7 @@ header {
     position: relative;
 }
 ```
+
+## Caching
+
+Static resources are by default cached for 1 hour. During development, it is recommended to disable the cache inside the browser so you can immediately verify your changes. It is currently not possible to configure or disable the asset cache in C3S using configuration.
