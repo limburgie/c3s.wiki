@@ -164,3 +164,33 @@ In that case, you can let the album and tour templates extend from the base temp
 Notice how the `extendsFrom` field is used to let the `album` and `tour` templates inherit from the `base` template. These templates replace the `${inserts.main}` placeholder with a template file that on its turn exposes an `${inserts.body}` placeholder that is finally replaced in the actual pages using these templates.
 
 Usually, it is a bad smell if you need deeply nested templates for your site. Using [Request parameters](Request-parameters) you can make normal pages more dynamic, because their contents can be rendered based on the values of those parameters. Most oftenly, this is a nice alternative to nesting templates.
+
+## Include other pages
+
+Sometimes it is useful to include other template files in an existing template file. This is especially useful when writing macros in [templating languages](Templating-languages) like FreeMarker and Velocity.
+
+```freemarker
+<#-- A macro in FreeMarker -->
+<#macro hello name>
+    Hello, ${name}!
+</#macro>
+```
+
+```vm
+#* A macro in Velocity *#
+#macro (hello $name)
+    Hello, $name!
+#end
+```
+
+You can include such files using respectively the `<#include>` macro in FreeMarker or the `#parse` macro in Velocity. Beware always to point to an absolute path from your website's root:
+
+```freemarker
+<#-- Include a template file in FreeMarker -->
+<#include "/includes/init.ftl">
+```
+
+```velocity
+#* Include a template file in Velocity *#
+#parse ("/includes/init.vm")
+```
