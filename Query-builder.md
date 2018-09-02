@@ -73,40 +73,40 @@ ${api.query("book").with("author", tolkien).findAll()}
 Dates are queried just like text values. If you want to match today's date, you can use the short-hand `withDateToday` method.
 
 ```
-api.query("event").with("date", "2018-01-01").findAll()
-api.query("event").withDateToday("date").findAll()
+${api.query("event").with("date", "2018-01-01").findAll()}
+${api.query("event").withDateToday("date").findAll()}
 ```
 
 You can also query date ranges, useful for e.g. listing past or upcoming events:
 
 ```
-api.query("event").withDateInPast("date").findAll()       // Returns past events up to now
-api.query("event").withDateInFuture("date").findAll()     // Returns upcoming event from now on
+${api.query("event").withDateInPast("date").findAll()}       // Returns past events up to now
+${api.query("event").withDateInFuture("date").findAll()}     // Returns upcoming event from now on
 ```
 
 The `withDateInPast` and `withDateInFuture` methods take the current timestamp into account. You can also query items with a date before the start or after the end of today's date:
 
 ```
-api.query("event").withDateBeforeToday("date").findAll()   // Returns past events up to the start of this day
-api.query("event").withDateAfterToday("date").findAll()    // Returns upcoming events from tomorrow on
+${api.query("event").withDateBeforeToday("date").findAll()}   // Returns past events up to the start of this day
+${api.query("event").withDateAfterToday("date").findAll()}    // Returns upcoming events from tomorrow on
 ```
 
 ## Get total item count
 
 ```
-api.query("book").with("genre", "Science Fiction").count()
+${api.query("book").with("genre", "Science Fiction").count()}
 ```
 
 ## Get random item(s)
 
 ```
-api.query("book").findRandom()
+${api.query("book").findRandom()}
 ```
 
 Retrieves 1 random book.
 
 ```
-api.query("book").findRandom(5)
+${api.query("book").findRandom(5)}
 ```
 
 Retrieves at most 5 random books.
