@@ -50,6 +50,8 @@ Published at <em>${publishDate.format("HH:mm").withTimeZone("Europe/Brussels")}<
 Gepubliceerd op <em>${publishDate.format("EEEE d MMMM yyyy 'om' HH'u'mm").withLocale("nl_BE")}</em>
 ```
 
+Notice that you can configure [location settings](Location-settings) so you don't need to configure a custom locale or time zone for each date retrieval.
+
 ## Number
 
 Call `getNumber(fieldName)` to return a `NumberField` object. Then use one of the `format` functions to convert the number to a text based value, using the default locale or a custom locale, with or without decimals:
@@ -60,6 +62,8 @@ Progress: ${percentage.format("0")}%                            <#-- returns e.g
 Progress: ${percentage.format("00.0#")}                         <#-- returns e.g. "54.34" or "54.6" -->
 Voortgang: ${percentage.format("00.00").withLocale("nl_BE")}    <#-- returns e.g. "54,34" -->
 ```
+
+Notice that you can configure [location settings](Location-settings) so you don't need to configure a custom locale or time zone for each number retrieval.
 
 ## WebLink
 
