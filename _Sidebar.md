@@ -7,6 +7,7 @@
   * [Page templating](Page-templating)
   * [Static resources](Static-resources)
   * [Error page](Error-page)
+  * [Location settings](Location-settings)
 * Write page contents
   * [Content repositories](Content-repositories)
   * [Content API](Content-API)
