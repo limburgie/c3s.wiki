@@ -17,7 +17,7 @@ C3S is a website builder that simplifies the creation and maintenance of content
 
 ## TL;DR... How does this work?
 
-In C3S, you first write a `c3s.json` file that defines the structure of your new website and the parameters to connect to the content API. E.g. suppose your site only has two pages (home and news) and its content is hosted by a Prismic.io repository:
+In C3S, you first write a `c3s.json` file that defines the structure of your new website and the parameters to connect to the content API. E.g. suppose your site only has two pages (home and news) and its content is hosted by a [Prismic.io](https://prismic.io) repository:
 
 ```json
 {
