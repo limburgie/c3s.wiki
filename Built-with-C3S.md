@@ -1,4 +1,4 @@
-C3S is used for the following website. Visit them to see how fast C3S loads or check out the Github link to learn how they were built.
+C3S is used for the following websites. Visit them to see how fast C3S is in reality and make sure to check out the accompanying Github link to see how simple it is to create a site with C3S.
 
 ## INR Diary
 
