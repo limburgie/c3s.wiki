@@ -35,3 +35,7 @@ Bridge Club Lanaken is a local club for bridge players. The Prismic.io repositor
 
 * Website URL: [http://www.bridgeclublanaken.be](http://www.bridgeclublanaken.be)
 * Github URL: [https://github.com/limburgie/bridge-club-lanaken](https://github.com/limburgie/bridge-club-lanaken)
+
+## Your own?
+
+Have you built your website with C3S as well? Drop me an email to have it listed on this page!
