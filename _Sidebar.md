@@ -18,4 +18,4 @@
   * [Request parameters](Request-parameters)
 * Manage multiple sites
   * [Site registry](Site-registry)
-* [References](References)
+* [Built with C3S](Built-with-C3S)
