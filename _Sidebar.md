@@ -16,6 +16,7 @@
   * [Page variables](Page-variables)
   * [Templating engines](Templating-engines)
   * [Request parameters](Request-parameters)
+  * [Inline editing](Inline-editing)
 * Manage multiple sites
   * [Site registry](Site-registry)
 * [Built with C3S](Built-with-C3S)
