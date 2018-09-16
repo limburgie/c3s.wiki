@@ -92,7 +92,7 @@ If you've used different values for the content type (`news`) and field name (`t
 </ul>
 ```
 
-Go to http://www.c3s-quickstart.com:8080/news and you should see the field value of the item you've just created!
+Go to http://www.c3s-quickstart.com:8080/news and you should see the field value of the item you've just created! Press the "e" key on the keyboard to enable inline editing mode: click on the "Edit" link next to a news item to redirect to the edit screen of the content item.
 
 ## What's next?
 
