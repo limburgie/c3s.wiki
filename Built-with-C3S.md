@@ -6,7 +6,7 @@ C3S is used for the following websites. Visit them to see how fast C3S is in rea
 
 INR Diary is a medical app for following up an anticoagulation therapy, used by people that take blood thinner medication on a daily basis. This one-pager uses a Prismic.io repository in the background to store most content blocks. E.g. the people reviews section uses the randomise feature to show 12 random reviews from a total of 20 user reviews.
 
-* Website URL: [http://www.inrdiary.com](http://www.inrdiary.com)
+* Website URL: [https://www.inrdiary.com](http://www.inrdiary.com)
 * Github URL: [https://github.com/limburgie/inr-diary-website](https://github.com/limburgie/inr-diary-website)
 
 ## Barabas Bilzen
@@ -15,7 +15,7 @@ INR Diary is a medical app for following up an anticoagulation therapy, used by 
 
 Barabas is a local tapas bar that uses a Prismic.io repository for displaying carousels, contact information, opening hours and the different menus. The site's content is maintained by the owners of the bar.
 
-* Website URL: [http://www.barabas-bilzen.be](http://www.barabas-bilzen.be)
+* Website URL: [https://www.barabas-bilzen.be](http://www.barabas-bilzen.be)
 * Github URL: [https://github.com/limburgie/barabas](https://github.com/limburgie/barabas)
 
 ## St.-Rochus Zutendaal
@@ -24,7 +24,7 @@ Barabas is a local tapas bar that uses a Prismic.io repository for displaying ca
 
 St.-Rochus Zutendaal is a local carabiners guild. A Prismic.io repository is used to store information about the carabiners and the competition games they play. There is also an album and a hall of fame section that safeguards the historic achievements of the club and its members. The site is maintained by the secretary of the guild.
 
-* Website URL: [http://www.st-rochuszutendaal.be](http://www.st-rochuszutendaal.be)
+* Website URL: [https://www.st-rochuszutendaal.be](http://www.st-rochuszutendaal.be)
 * Github URL: [https://github.com/limburgie/rochus-prismic](https://github.com/limburgie/rochus-prismic)
 
 ## Bridge Club Lanaken
@@ -33,7 +33,7 @@ St.-Rochus Zutendaal is a local carabiners guild. A Prismic.io repository is use
 
 Bridge Club Lanaken is a local club for bridge players. The Prismic.io repository stores the results of their sessions and informs members about upcoming events. Before the website, all of this information had to be sent by mail. The website is maintained by the secretary of the club.
 
-* Website URL: [http://www.bridgeclublanaken.be](http://www.bridgeclublanaken.be)
+* Website URL: [https://www.bridgeclublanaken.be](http://www.bridgeclublanaken.be)
 * Github URL: [https://github.com/limburgie/bridge-club-lanaken](https://github.com/limburgie/bridge-club-lanaken)
 
 ## Your own?
