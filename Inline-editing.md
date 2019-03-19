@@ -43,6 +43,8 @@ You can style the edit link as desired. E.g. to display the word "Edit", do some
 
 ## User manual
 
-On an editing enabled C3S site, an author (or anyone, really) can simply press the "e" key on the keyboard to toggle the visibility of the edit links. Click once to show all links and click again (or refresh the page) to hide them again.
+On an editing enabled C3S site, an author (or anyone, really) can simply press the "e" key on the keyboard (for desktop browsers) or shake the device (for mobile devices) to toggle the visibility of the edit links.
+
+Pressing the "e" key or shaking the device once will show all links. Press the "e" key or shake the device again (or refresh the page) to hide them again.
 
 All edit links will open in a new tab by default.
