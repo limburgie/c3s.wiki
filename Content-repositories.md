@@ -14,7 +14,7 @@ All supported repositories have a free and a commercial tier. For small to mediu
 
 ## Which content repository to use?
 
-It is up to you, really. It is not my intention to compare these products side by side. In my own experience, Prismic.io is easier to start with and a tiny bit more user friendly for your authors to work with. Contentful offers more advanced functions such as field validation and an input API. Just give both of them a try to decide what's the best option for your website (and your authors). GraphCms is somewhere in between.
+It is up to you, really. It is not my intention to compare these products side by side. In my own experience, Prismic.io is easier to start with and a tiny bit more user friendly for your authors to work with. Contentful offers more advanced functions such as field validation and an input API. GraphCms is somewhere in between. Just give all three of them a try to decide what's the best option for your website (and your authors). 
 
 ## Connect to a content repository
 
