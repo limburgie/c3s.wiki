@@ -1,4 +1,4 @@
-C3S supports content [localization](Localization). But even if your website is unilingual, your website targets have a specific audience for a specific location in a specific time zone, with content in a specific locale.
+C3S supports content [localization](Localization). But even if your website is unilingual, your website usually targets a specific audience for a specific location in a specific time zone, with content in a specific locale.
 
 ## Default location settings
 
@@ -29,6 +29,8 @@ Instead of setting the right locale and time zone for each date (or number) retr
     }
 }
 ```
+
+The configured `locale` in the `locationSettings` is used both for date and number representation and for accessing content.
 
 ## Match with repository settings
 
