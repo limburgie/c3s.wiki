@@ -27,4 +27,38 @@ This can come in handy when marking the currently active language in your langua
 
 ## Translatable labels
 
-In your 
+If you're running a multilingual website, not only your dynamic content is translated but also several "hard-coded" phrases and labels across different pages.
+
+In C3S you can define translatable labels by creating language bundle files inside an `i18n` folder of your base path:
+
+```
+site/
+├─ assets/
+├─── ...
+├─ i18n/
+├─── i18n.properties
+├─── i18n_nl_BE.properties
+├─── i18n_fr.properties
+├─ pages/
+├─── ...
+├─ templates/
+├─── ...
+├─ c3s.json
+````
+
+The names of these resource bundle files always have to start with `i18n`, optionally followed by a locale (language only or language + country) and with the `.properties` extension.
+
+The contents of these files look like this:
+
+```properties
+choose-your-language=Choose your language
+hello-x=Hello, {0}!
+```
+
+Labels are translated inside the page based on the currently active locale. Use the `i18n` [page variable](Page-variables) to retrieve or format the translated value for a language key:
+
+```html
+${i18n["choose-your-language"]}
+${i18n.get("choose-your-language")}
+${i18n.format("hello-x", "Peter")}
+```
