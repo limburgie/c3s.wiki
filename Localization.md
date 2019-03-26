@@ -24,3 +24,7 @@ The current language is ${request.locale.getDisplayName(request.locale)}.
 ```
 
 This can come in handy when marking the currently active language in your language picker.
+
+## Translatable labels
+
+In your 
