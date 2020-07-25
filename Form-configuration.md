@@ -1,6 +1,8 @@
 ## Contact forms in C3S
 
-C3S supports a basic form (pun intended) of contact form handling. [Forms are written](Write-contact-form) as normal HTML forms in C3S' pages. Field values that are submitted through the form are available as template variables in [form email templates](Form-email-templates). Hidden form fields are used to connect to the proper form email template.
+C3S supports a basic form (pun intended) of contact form handling. [Forms are written](Write-contact-form) as normal HTML forms in C3S' pages. Field values that are submitted through the form are available as template variables in [form email templates](Form-email-templates). Hidden form fields are used for finetuning form handling.
+
+The resulting email is always sent to the owner of the site, defined by the mail settings (see below). It is also possible to add CC/BCC copies.
 
 ## Configuration
 
