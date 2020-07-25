@@ -18,6 +18,10 @@
   * [Request parameters](Request-parameters)
   * [Inline editing](Inline-editing)
   * [Localization](Localization)
+* Contact form handling
+  * [Form configuration](Form-configuration)
+  * [Write a contact form](Write-contact-form)
+  * [Form email templates](Form-email-templates)
 * Manage multiple sites
   * [Site registry](Site-registry)
 * [Built with C3S](Built-with-C3S)
