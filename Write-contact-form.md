@@ -7,10 +7,10 @@ A contact form is just a basic HTML Form with a specific `action`, two required 
     <label for="name">Your name</label>
     <input id="name" type="text" name="name" required/>
 
-    <label for="email">Jouw e-mailadres</label>
+    <label for="email">Your email address</label>
     <input id="email" type="email" name="email" required/>
 
-    <label for="feedback">Jouw feedback</label>
+    <label for="feedback">Your feedback</label>
     <textarea id="feedback" name="feedback" required></textarea>
 
     <button type="submit">Send</button>
@@ -42,10 +42,10 @@ Use a field with name `form` to redirect the form to a different form handler (a
     <label for="name">Your name</label>
     <input id="name" type="text" name="name" required/>
 
-    <label for="email">Jouw e-mailadres</label>
+    <label for="email">Your email address</label>
     <input id="email" type="email" name="email" required/>
 
-    <label for="feedback">Jouw feedback</label>
+    <label for="feedback">Your feedback</label>
     <textarea id="feedback" name="feedback" required></textarea>
 
     <button type="submit">Send</button>
@@ -65,10 +65,10 @@ Use a field with name `referer` to specify the URL to which the user is redirect
     <label for="name">Your name</label>
     <input id="name" type="text" name="name" required/>
 
-    <label for="email">Jouw e-mailadres</label>
+    <label for="email">Your email address</label>
     <input id="email" type="email" name="email" required/>
 
-    <label for="feedback">Jouw feedback</label>
+    <label for="feedback">Your feedback</label>
     <textarea id="feedback" name="feedback" required></textarea>
 
     <button type="submit">Send</button>
