@@ -5,13 +5,13 @@ A contact form is just a basic HTML Form with a specific `action`, two required 
 ```ftl
 <form action="/submit" method="post">
     <label for="name">Your name</label>
-    <input type="text" name="name"/>
+    <input id="name" type="text" name="name" required/>
 
-    <label for="email">Your email address</label>
-    <input type="email" name="email"/>
+    <label for="email">Jouw e-mailadres</label>
+    <input id="email" type="email" name="email" required/>
 
-    <label for="feedback">Your feedback</label>
-    <textarea name="feedback"></textarea>
+    <label for="feedback">Jouw feedback</label>
+    <textarea id="feedback" name="feedback" required></textarea>
 
     <button type="submit">Send</button>
 </form>
@@ -37,16 +37,16 @@ Use a field with name `form` to redirect the form to a different form handler (a
 
 ```ftl
 <form action="/submit" method="post">
-    <input type="hidden" name="form" value="contact"/>
+    <input type="hidden" name="form" value="Contact"/>
 
     <label for="name">Your name</label>
-    <input type="text" name="name"/>
+    <input id="name" type="text" name="name" required/>
 
-    <label for="email">Your email address</label>
-    <input type="email" name="email"/>
+    <label for="email">Jouw e-mailadres</label>
+    <input id="email" type="email" name="email" required/>
 
-    <label for="feedback">Your feedback</label>
-    <textarea name="feedback"></textarea>
+    <label for="feedback">Jouw feedback</label>
+    <textarea id="feedback" name="feedback" required></textarea>
 
     <button type="submit">Send</button>
 </form>
@@ -63,13 +63,13 @@ Use a field with name `referer` to specify the URL to which the user is redirect
     <input type="hidden" name="referer" value="/thanks"/>
 
     <label for="name">Your name</label>
-    <input type="text" name="name"/>
+    <input id="name" type="text" name="name" required/>
 
-    <label for="email">Your email address</label>
-    <input type="email" name="email"/>
+    <label for="email">Jouw e-mailadres</label>
+    <input id="email" type="email" name="email" required/>
 
-    <label for="feedback">Your feedback</label>
-    <textarea name="feedback"></textarea>
+    <label for="feedback">Jouw feedback</label>
+    <textarea id="feedback" name="feedback" required></textarea>
 
     <button type="submit">Send</button>
 </form>
