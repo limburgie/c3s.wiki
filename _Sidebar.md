@@ -24,4 +24,6 @@
   * [Form email templates](Form-email-templates)
 * Manage multiple sites
   * [Site registry](Site-registry)
+* SEO
+  * [Sitemap generation](Sitemap-generation)
 * [Built with C3S](Built-with-C3S)
