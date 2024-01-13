@@ -25,6 +25,21 @@ The current language is ${request.locale.getDisplayName(request.locale)}.
 
 This can come in handy when marking the currently active language in your language picker.
 
+## Show content in specific locale and/or time zone
+
+When working with the content API, locale and time zone are automatically based on the
+
+```freemarker
+<#-- No specific locale or time zone is used, so "Monday 1 January 16:00" is displayed -->
+${api.query("event").getDate("eventDate").format("EEEE d MMMM HH':'mm")}
+
+<#-- A specific locale is used, so "maandag 1 januari 16:00" is displayed -->
+${api.query("event").getDate("eventDate").format("EEEE d MMMM HH':'mm").withLocale("nl_BE")}
+
+<#-- A specific time zone is used, so "Monday 1 January 17:00" is displayed -->
+${api.query("event").getDate("eventDate").format("EEEE d MMMM HH':'mm").withTimeZone("Europe/Brussels")}
+```
+
 ## Translatable labels
 
 If you're running a multilingual website, not only your dynamic content is translated but also several "hard-coded" phrases and labels across different pages.
