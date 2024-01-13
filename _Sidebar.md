@@ -17,8 +17,8 @@
   * [Request parameters](Request-parameters)
   * [Inline editing](Inline-editing)
 * Localization
-  * [Configure location settings](Location-settings)
-  * [Localizing page content](Localization)
+  * [Configure location settings](Configure-location-settings)
+  * [Localize page content](Localize-page-content)
 * Contact form handling
   * [Form configuration](Form-configuration)
   * [Write a contact form](Write-contact-form)
