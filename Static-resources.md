@@ -52,3 +52,9 @@ header {
 ## Caching
 
 Static resources are by default cached for 1 hour. During development, it is recommended to disable the cache inside the browser so you can immediately verify your changes. It is currently not possible to configure or disable the asset cache in C3S using configuration.
+
+## Automatic SASS compilation
+
+SASS files (CSS with .scss extension) are automatically parsed by C3S and the result of the SASS parser is also cached. If C3S receives a request for a CSS file and it cannot find that file, it will look for a SASS file with the same name on the same location. If such file can be found and successfully parsed, C3S will return the parsed CSS as if it was residing on the server.
+
+This way, you can keep your HTML file clean like the example above, while using SASS instead of CSS to simplify development.
