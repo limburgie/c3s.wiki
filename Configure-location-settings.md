@@ -57,7 +57,8 @@ Make sure to put the most general locale first in the list. You can specify as m
 If C3S receives a page request for a multilingual site, it will first check if the URL that is requested contains a language prefix that matches with one of the defined locales in `c3s.json`. If that's the case, it will serve that page in the requested language.
 
 ```
-/nl/news -> return page News and set locale to nl_BE
+/nl/news 
+    -> return page News and set locale to nl_BE
 ```
 
 If the requested URL has no language prefix, C3S will perform a redirect to the URL with a language prefix included. To decide which language to redirect to, C3S will perform two steps:
@@ -65,13 +66,22 @@ If the requested URL has no language prefix, C3S will perform a redirect to the 
 First, it tries to figure out the locales of the browser that sent the request. If the language of one of those locales matches the configured locales in `c3s.json`, then that language is redirected to.
 
 ```
-/news -> browser locales = nl,en -> nl matches with nl_BE in c3s.json -> redirect to /nl/news -> return page News and set locale to nl_BE
+/news 
+    -> browser locales = nl,en 
+    -> nl matches with nl_BE in c3s.json 
+    -> redirect to /nl/news 
+    -> return page News and set locale to nl_BE
 ```
 
 If there are no browser locales or the browser locales don't match any language in `c3s.json`, then C3S will pick the locale that is first in the list in `c3s.json` as the designated language.
 
 ```
-/news -> browser locales = fr,it -> no matches with c3s.json so pick first defined locale en_US -> redirect to /en/news -> return page News and set locale to en_US
+/news 
+    -> browser locales = fr,it 
+    -> no matches with locales in c3s.json
+    -> pick first defined locale in c3s.json = en_US 
+    -> redirect to /en/news 
+    -> return page News and set locale to en_US
 ```
 
 ### Match with repository settings
