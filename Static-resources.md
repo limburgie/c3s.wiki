@@ -25,7 +25,7 @@ As you can see, `style.css` resides in `assets/css` relatively to the `c3s.json`
 
 If you need to reference static resources from a page or template, it is recommended to use absolute URLs:
 
-```ftl
+```html
 <!doctype html>
 <html>
 <head>
@@ -55,6 +55,43 @@ Static resources are by default cached for 1 hour. During development, it is rec
 
 ## Automatic SASS compilation
 
-SASS files (CSS with .scss extension) are automatically parsed by C3S and the result of the SASS parser is also cached. If C3S receives a request for a CSS file and it cannot find that file, it will look for a SASS file with the same name on the same location. If such file can be found and successfully parsed, C3S will return the parsed CSS as if it was residing on the server.
+SASS files (CSS with .scss extension) are automatically parsed by C3S and the result of the SASS parser is also cached. If C3S receives a request for a CSS file and it cannot find that file, it will look for a SCSS file with the same name on the same location. If such file can be found and successfully parsed, C3S will return the parsed CSS as if it was residing on the server.
 
 This way, you can keep your HTML file clean like the example above, while using SASS instead of CSS to simplify development.
+
+Your file structure would look like this:
+
+```
+site/
+├─ assets/
+├─── css/
+├───── style.scss
+├─ pages/
+├─── ...
+├─ c3s.json
+```
+
+In your page or template you would still reference the stylesheet as if it was normal CSS:
+
+```html
+<!doctype html>
+<html>
+<head>
+    <title>...</title>
+    <link href="/assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+    ...
+</body>
+</html>
+```
+
+But in reality, your CSS file is actually a SASS file:
+
+```scss
+body {
+  h1 {
+    margin-top: 20px;
+  }
+}
+```
