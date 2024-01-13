@@ -7,7 +7,6 @@
   * [Page templating](Page-templating)
   * [Static resources](Static-resources)
   * [Error page](Error-page)
-  * [Location settings](Location-settings)
 * Write page contents
   * [Content repositories](Content-repositories)
   * [Content API](Content-API)
@@ -17,7 +16,9 @@
   * [Templating engines](Templating-engines)
   * [Request parameters](Request-parameters)
   * [Inline editing](Inline-editing)
-  * [Localization](Localization)
+* Localization
+  * [Configure location settings](Location-settings)
+  * [Localizing page content](Localization)
 * Contact form handling
   * [Form configuration](Form-configuration)
   * [Write a contact form](Write-contact-form)
