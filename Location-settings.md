@@ -1,4 +1,4 @@
-C3S supports content [localization](Localization). But even if your website is unilingual, your website usually targets a specific audience for a specific location in a specific time zone, with content in a specific locale.
+C3S supports page and content [localization](Localization). But even if your website is unilingual, your website usually targets a specific audience for a specific location in a specific time zone, with content in a specific locale.
 
 ## Default location settings
 
