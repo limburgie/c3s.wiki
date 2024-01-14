@@ -87,3 +87,5 @@ If there are no browser locales or the browser locales don't match any language 
 ### Match with repository settings
 
 If you're using Prismic as [content repository](Content-repositories), make sure to use the **exact same** locales (including the country) in the configuration settings. This is not necessary if your site only supports a single locale or if you don't have any locales defined.
+
+Also, it is important when using uids or slugs that you have the exact same uid for each translation. Otherwise, switching languages when on an article detail page might not work as expected.
