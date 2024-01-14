@@ -37,7 +37,7 @@ For a language picker, it is important to translate the URL of the current page 
       </a>
       <div class="dropdown-menu">
          <#list site.locales as locale>
-            <a class="dropdown-item <#if locale == request.locale>active</#if>" href="${uri.of(request.page, locale.language)}">
+            <a class="dropdown-item <#if locale == request.locale>active</#if>" href="${uri.ofCurrent(locale.language)}">
                ${locale.language?upper_case}
             </a>
          </#list>
@@ -48,7 +48,7 @@ For a language picker, it is important to translate the URL of the current page 
 
 So first we check if the `site` has multiple `locales` (otherwise it is not very useful to show a language picker. Then we show the current locale's language on top of the dropdown using `request.locale`.
 
-Inside the dropdown menu we loop over all `locales` in the `site`. For each locale we use `uri` to produce a URL of the current page (`request.page`) in the designated locale.
+Inside the dropdown menu we loop over all `locales` in the `site`. For each locale we use `uri.ofCurrent()` to produce a URL of the current page in the designated language.
 
 ## Translatable labels
 
