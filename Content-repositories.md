@@ -4,23 +4,22 @@ In this page we explain how to connect to such content repository and what the d
 
 ## Supported content repositories
 
-Currently C3S supports 3 headless content repositories:
+Currently C3S supports 2 headless content repositories:
 
 * [Prismic.io](https://prismic.io)
 * [Contentful](https://www.contentful.com)
-* [GraphCms](https://graphcms.com)
 
 All supported repositories have a free and a commercial tier. For small to medium sized websites, the free tier of these products is more than enough.
 
 ## Which content repository to use?
 
-It is up to you, really. It is not my intention to compare these products side by side. In my own experience, Prismic.io is easier to start with and a tiny bit more user friendly for your authors to work with. Contentful offers more advanced functions such as field validation and an input API. GraphCms is somewhere in between. Just give all three of them a try to decide what's the best option for your website (and your authors). 
+It is up to you, really. It is not my intention to compare these products side by side. In my own experience, Prismic.io is easier to start with and a tiny bit more user friendly for your authors to work with. Contentful offers more advanced functions such as field validation and an input API. Just give both of them a try to decide what's the best option for your website (and your authors). 
 
 ## Connect to a content repository
 
 C3S offers a generic [content API](Content-API) that can query the content repository for its contents. In order for this to work, you must of course tell C3S where to find this content repository and how to connect to it. All of this is done in `c3s.json` by means of the `contentRepositoryConnection` field. This field has 3 properties:
 
-* `type`: repository type to connect to. Should be `CONTENTFUL`, `PRISMIC` or `GRAPHCMS`.
+* `type`: repository type to connect to. Should be `CONTENTFUL` or `PRISMIC`.
 * `repositoryId`: identifier of the repository or space to connect to.
 * `accessToken`: secret token needed to connect to the repository or space.
 
@@ -74,19 +73,3 @@ For Contentful, the `repositoryId` is the **Space ID** of your space. The `acces
 ```
 
 Note that in the case of Contentful, the `accessToken` is always mandatory, even if you're using the free tier.
-
-### Connect to GraphCms
-
-For GraphCms, the `repositoryId` is the endpoint URL. You can find this endpoint on the dashboard of your GraphCms instance. You also have to create a permanent auth token in the Settings. This auth token will serve as the `accessToken` for your configuration.
-
-```json
-{
-    "name": "Sample GraphCms site",
-
-    "contentRepositoryConnection": {
-        "type": "GRAPHCMS",
-        "repositoryId": "https://api-euwest.graphcms.com/v1/cjjtnn33q004g01bu85e3bmlj/master",
-        "accessToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ2ZXJzaW9uIjoxLCJ0b2tlbklkIjoiOGY5ZTJkNzUtZDU3NC00NDlmLWIwY2MtZTdiZmZjYjIwNjBkIn0.TFb7xerfiIr9zfOdyWv7avwcaaN2_tcEgv13YzX90GU"
-    }
-}
-```
