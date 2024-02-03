@@ -1,14 +1,4 @@
-For writing page and template contents, you have the freedom to choose a templating engine of your preference. 
-
-## Supported templating engines
-
-Currently, C3S supports 3 different templating engines:
-
-* [FreeMarker](https://freemarker.apache.org) (version 2.3)
-* [Velocity](https://velocity.apache.org) (version 1.7)
-* [Thymeleaf](https://www.thymeleaf.org) (version 2.1.6)
-
-If you want to learn more about the syntax and expressions for one of the languages, please visit its respective documentation pages.
+C3S is built to support multiple templating engines. Since version 1.6.0 however, only Freemarker remains supported.
 
 ## Default templating engine
 
@@ -21,11 +11,9 @@ To work with a different templating engine, add the `templateEngine` field to th
 ```json
 {
     "name": "Site name",
-    "templateEngine": "VELOCITY"
+    "templateEngine": "XXX"
 }
 ```
 
 Possible values are:
 * `FREEMARKER`: default value. Can be omitted.
-* `VELOCITY`
-* `THYMELEAF`
