@@ -76,3 +76,25 @@ Use a field with name `referer` to specify the URL to which the user is redirect
 ```
 
 In this case, the user is redirected to the `/thanks` page on successful form submission. If this field is left empty, the user is redirected to the homepage of the site.
+
+### Recaptcha
+
+Recaptcha is required by default. C3S uses Recaptcha v3 so use the following procedure to implement it in the site.
+
+First, add the following javascript to the bottom of the page.
+```
+<script src="https://www.google.com/recaptcha/api.js"></script>
+<script>
+   function onSubmit(token) {
+     document.querySelector("form").submit();
+   }
+</script>
+```
+
+Next, change the button in your form to the following:
+```
+<button class="g-recaptcha" 
+        data-sitekey="reCAPTCHA_site_key" 
+        data-callback="onSubmit" 
+        data-action="submit">Submit</button>
+```
