@@ -6,7 +6,7 @@ C3S stores the mappings of your site in a so-called site registry. There are dif
 
 The 
 
-```yml
+```yaml
 c3s.siteconnectionregistry:
   type: LOCAL
   www.my-website-a.com:
