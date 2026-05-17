@@ -94,7 +94,7 @@ c3s.siteconnectionregistry:
     url: s3://s3.<region>.amazonaws.com/<bucket>/<optional-path>/
     principal: XXX
     secret: XXX
-  # Remote path
+  # DO
   www.example-do.com:
     name: My Website (DO)
     type: S3
