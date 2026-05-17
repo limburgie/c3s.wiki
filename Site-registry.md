@@ -34,7 +34,7 @@ To circumvent these problems, C3S also provides a **database implementation** of
 
 You must configure the database implementation inside the `application.yml`:
 
-```yml
+```yaml
 c3s.siteconnectionregistry:
   type: DATABASE
 
@@ -43,8 +43,8 @@ spring:
     url: jdbc:mysql://localhost/c3s
     username: c3s
     password: c3s
-    driver-class-name=com.mysql.jdbc.Driver
-  jpa.hibernate.ddl-auto=update
+    driver-class-name: com.mysql.jdbc.Driver
+  jpa.hibernate.ddl-auto: update
 ```
 
 So first set up C3S to use the database registry instead of the local (property based) registry. After that, set up the database connection properties where the mappings should be stored. C3S currently only supports MySQL.
@@ -65,7 +65,7 @@ The properties that need to be specified above depend on the selected asset stor
 
 This is the ideal option for local development of a site. In this case the configuration is as follows:
 
-```application.yml
+```yaml
 c3s.siteconnectionregistry:
   # Local path
   www.example-local.com:
@@ -85,7 +85,7 @@ In both cases, the `url` should point to the location of the `c3s.json` file.
 
 This is the recommended option for production use. In this case, the site assets are stored in an S3 bucket. Currently, both AWS and Digital Ocean are supported. With this option, make sure to also include the `principal` (access key) and `secret` (secret key) properties.
 
-```application.yml
+```yaml
 c3s.siteconnectionregistry:
   # AWS
   www.example-aws.com:
@@ -109,7 +109,7 @@ Make sure to use the correct `url` format (the one that includes the region). Ot
 
 Files that C3S retrieves from an asset store can be cached. The cache can be enabled in `application.yml`:
 
-```yml
+```yaml
 c3s.siteassetstore.cache:
   enabled: true
   max-entries: 10000
