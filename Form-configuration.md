@@ -10,11 +10,22 @@ To enable contact forms, we first have to configure it in `c3s.json`. There are 
 
 ### Mail settings
 
-In this part of the configuration, the SMTP server is configured that is used to send emails from form submissions. The configuration assumes typical SMTP with authentication (Gmail, Postale, ...). Configure this in the root of your `c3s.json` file:
+This part of the `c3s.json` holds the configuration used to send emails from C3S. At the moment, three mail sender options are available:
+
+* SMTP configuration
+* Amazon SES
+* Flexmail
+
+The name of the sender is always the site's `name` which is also configured in `c3s.json`.
+
+#### SMTP settings
+
+This option assumes typical SMTP with authentication (Gmail, Postale, ...). The from address is always the `username`.
 
 ```json
 {
     "mailSettings": {
+        "type": "SMTP",
         "host": "mail.postale.io",
         "port": 587,
         "username": "me@mydomain.com",
@@ -23,7 +34,36 @@ In this part of the configuration, the SMTP server is configured that is used to
 }
 ```
 
-The `username` is automatically also the sender of the emails. The name of the sender is the site's `name` which is also configured in `c3s.json`.
+#### Amazon SES settings
+
+In this case, the `username` and the `password` are respectively the access key and the secret key created in the IAM of AWS that has permissions to access the SES instance. The `fromAddress` needs to be configured as a verified sender in SES for the account. Optionally, the `host` can be added to indicate the region where the SES instance is present. The default region is `eu-west-3`.
+
+```json
+{
+    "mailSettings": {
+        "type": "SES",
+        "fromAddress": "info@example.com",
+        "username": "AKIA6LRJ3OB5D3OOIC57",
+        "password": "n07RaJtbhg2s5e4s+HjROthCslQTjeWw/KKz9lr1",
+        "host": "eu-west-1"
+    }
+}
+```
+
+#### Flexmail settings
+
+In this case, the `username` and the `password` are respectively the account ID and the personal access token of your account. The `fromAddress` needs to be a verified sender in your Flexmail account.
+
+```json
+{
+    "mailSettings": {
+        "type": "FLEXMAIL",
+        "fromAddress": "info@example.com",
+        "username": "82914",
+        "password": "1d2fc44d1cc3abb5c60c414935346b5dbf25ae01286772c024a1f2a8b77933f6"
+    }
+}
+```
 
 ### Form definitions
 
