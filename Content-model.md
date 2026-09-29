@@ -95,7 +95,7 @@ Call `getAsset(fieldName)` to return an `AssetLink` object. Besides its URL, all
 <a href="${doc.url}">${doc.url}</a> (${link.extension}, ${link.size!?c}, ${link.type!}, ${link.filename!})
 ```
 
-## Group
+## Repeatable group
 
 Call `getGroup(fieldName)` to return a repeatable field container inside your content item. From there on, you can proceed and retrieve properties of the elements of this field container.
 
@@ -103,6 +103,20 @@ Call `getGroup(fieldName)` to return a repeatable field container inside your co
 <#list contentItem.getGroup("testimonials") as testimonial>
     <blockquote>${testimonial.getText("body")}</blockquote>
     - ${testimonial.getText("name")}
+</#list>
+```
+
+## Mixed content
+
+Call `contentItem.getMixedContent("body")` to return the list of content blocks the editor defined inside the mixed content. Then check each content block's key to decide how to render the block.
+
+```ftl
+<#list contentItem.getMixedContent("body") as block>
+    <#if block.key == "image">
+        <p><img src="${block.image.finalUrl}" alt="${block.image.alt}"/></p>
+    <#elseif block.key == "text">
+        ${block.richText.html}
+    </#if>
 </#list>
 ```
 
