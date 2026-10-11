@@ -17,7 +17,7 @@ Call `getRichText(fieldName)` to return a `RichTextField` object. From this obje
 ```ftl
 <#assign body = contentItem.getRichText("body")>
 ${body.html}                 <#-- returns e.g. "<p>This alinea counts 33 characters.</p>" -->
-${body.abbreviate(20)}       <#-- returns "This alinea counts..."
+${body.abbreviate(20)}       <#-- returns "This alinea counts..." -->
 ```
 
 ## Boolean
@@ -26,7 +26,7 @@ Call `getBoolean(fieldName)` to return a boolean to be directly used in conditio
 
 ```ftl
 <#if contentItem.getBoolean("active")>
-    ${contentItem.getText("name")
+    ${contentItem.getText("name")}
 </#if>
 ```
 
@@ -71,7 +71,7 @@ Call `getWebLink(fieldName)` to return a `WebLink` object. After that you can re
 
 ```ftl
 <#assign link = contentItem.getWebLink("fb_link")>
-<a href="${link.url}">Visit our Facebook page!</a>
+<a href="${link}">Visit our Facebook page!</a>
 ```
 
 ## Geolocation
@@ -92,7 +92,7 @@ Call `getAsset(fieldName)` to return an `AssetLink` object. Besides its URL, all
 
 ```ftl
 <#assign doc = contentItem.getAsset("attachment")>
-<a href="${doc.url}">${doc.url}</a> (${link.extension}, ${link.size!?c}, ${link.type!}, ${link.filename!})
+<a href="${doc.url}">${doc.url}</a> (${doc.extension}, ${doc.size!?c}, ${doc.type!}, ${doc.filename!})
 ```
 
 ## Repeatable group
