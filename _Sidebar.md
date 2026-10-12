@@ -27,4 +27,5 @@
   * [Site registry](Site-registry)
 * SEO
   * [Sitemap generation](Sitemap-generation)
+  * [Favicon handling](Favicon-handling)
 * [Built with C3S](Built-with-C3S)
